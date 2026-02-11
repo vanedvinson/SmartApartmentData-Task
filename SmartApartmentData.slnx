@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SmartApartmentData.Geocode.Core/SmartApartmentData.Geocode.Core.csproj" />
+  <Project Path="SmartApartmentData.Geocode.Infrastructure/SmartApartmentData.Geocode.Infrastructure.csproj" />
+  <Project Path="SmartApartmentData.Geocode/SmartApartmentData.Geocode.csproj" />
+</Solution>
